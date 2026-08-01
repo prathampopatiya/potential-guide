@@ -3,7 +3,7 @@
   
 # Hi there, I'm Pratham! 👋
 
-###  Software Engineer | Security Researcher | Reverse Engineering | Malware development | Game security
+###  Security Researcher | Reverse Engineering | Malware development 
 
 *I love to break things, dig into software findout their inner workings exploit them * 
 
@@ -41,7 +41,7 @@
 
 ---
 
-### 💻 Tech Stack & Skills
+### Tech Stack & Skills
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
@@ -59,7 +59,7 @@
 </p>
 
 #### Core Focus
-- **Security & Systems:** Malware Development, Reverse Engineering, Windows/Linux Driver Development, Fuzzing, Vulnerability Research,Game Security
+- **Security & Systems:** Malware Development, Reverse Engineering, Windows/Linux Driver Development, Fuzzing, Vulnerability Research.
 - **Tools & Environment:** IDA Pro, Ghidra, WinDbg, x64dbg, AFL++/LibAFL, Kernel Debugging, Sysinternals
 
 ---
