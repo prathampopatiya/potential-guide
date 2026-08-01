@@ -5,7 +5,7 @@
 
 ###  Security Researcher | Reverse Engineering | Malware development 
 
-*I love to break things, dig into software findout their inner workings exploit them * 
+***I love to break things, dig into software findout their inner workings exploit them*** 
 
 <pre>
      ..                                                     
